@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Contact Us | Aerial World Services</title>
+
+<link rel="stylesheet" href="../css/style.css">
+
+</head>
+
+
+<body>
+
+
+<!-- HERO -->
+
+<header>
+
+<section class="hero services-hero">
+
+<div class="hero-content">
+
+<h1>CONTACT US</h1>
+
+<p>Book training, simulator sessions, or consultations</p>
+
+</div>
+
+</section>
+
+</header>
+
+
+
+
+<!-- NAVIGATION -->
+
+<section class="middle-nav">
+
+<ul>
+
+<li><a href="../index.html">HOME</a></li>
+
+<li><a href="about.html">ABOUT US</a></li>
+
+<li><a href="services.html">SERVICES</a></li>
+
+<li><a href="gallery.html">GALLERY</a></li>
+
+<li><a href="contact.html" class="active">CONTACT</a></li>
+
+</ul>
+
+</section>
+
+
+
+
+<!-- MAIN CONTENT -->
+
+<main>
+
+
+<section class="about-us">
+
+<h2>Get In Touch</h2>
+
+<p>
+We are here to help you begin your aviation journey. Schedule enquiries,
+simulator demonstrations, or training consultations below.
+</p>
+
+</section>
+
+
+
+
+<section class="service-list">
+
+
+
+<!-- CONTACT INFORMATION -->
+
+<div class="service-card">
+
+<h2>Contact Information</h2>
+
+
+<p>
+📍 Camden Airfield, Couva<br>
+Trinidad and Tobago
+</p>
+
+
+<p>
+📞 +1 (868) 620-3339<br>
+📞 +1 (868) 302-7487
+</p>
+
+
+<p>
+📧 Email: info@aerialworldservices.com
+</p>
+
+
+<p>
+🕒 Mon–Fri: 8:00 AM – 5:00 PM<br>
+Closed weekends & public holidays
+</p>
+
+
+</div>
+
+
+
+
+
+<!-- ENQUIRY FORM -->
+
+<div class="service-card">
+
+<h2>Send an Enquiry</h2>
+
+
+<form id="contactForm">
+
+
+<label for="name">
+Full Name
+</label>
+
+<input type="text" id="name" placeholder="Full Name" required
+style="width:100%; padding:10px; margin-bottom:10px;">
+
+
+
+<label for="email">
+Email Address
+</label>
+
+<input type="email" id="email" placeholder="Email Address" required
+style="width:100%; padding:10px; margin-bottom:10px;">
+
+
+
+<label for="subject">
+Subject
+</label>
+
+<input type="text" id="subject" placeholder="Subject" required
+style="width:100%; padding:10px; margin-bottom:10px;">
+
+
+
+<label for="message">
+Message
+</label>
+
+<textarea id="message" placeholder="Your Message" rows="5" required
+style="width:100%; padding:10px; margin-bottom:10px;"></textarea>
+
+
+
+<button type="submit" class="service-button">
+Send Message
+</button>
+
+
+</form>
+
+
+
+<p id="successMessage"
+style="display:none; margin-top:15px; font-weight:bold; color:green;">
+
+Thank you! Your enquiry has been received (demo system).
+
+</p>
+
+
+</div>
+
+
+
+
+
+
+<!-- APPOINTMENT SYSTEM -->
+
+<div class="service-card">
+
+<h2>Book an Appointment</h2>
+
+
+<p>
+Select a date and available time slot.
+</p>
+
+
+
+<form id="appointmentForm">
+
+
+
+<label for="appointmentType">
+Appointment Type
+</label>
+
+
+<select id="appointmentType" required
+style="width:100%; padding:10px; margin-bottom:10px;">
+
+
+<option value="">
+Select Appointment Type
+</option>
+
+<option value="training">
+Flight Training Enquiry
+</option>
+
+<option value="simulator">
+Simulator Demonstration
+</option>
+
+<option value="engineering">
+Engineering Consultation
+</option>
+
+
+</select>
+
+
+
+
+
+<label for="appointmentDate">
+Select Date
+</label>
+
+
+<input type="date" id="appointmentDate" required
+style="width:100%; padding:10px; margin-bottom:10px;">
+
+
+
+
+
+<label for="appointmentTime">
+Select Time Slot
+</label>
+
+
+<select id="appointmentTime" required
+style="width:100%; padding:10px; margin-bottom:10px;">
+
+
+<option value="">
+Select Time Slot
+</option>
+
+
+<option value="08:00">
+08:00 – 09:00
+</option>
+
+
+<option value="09:00">
+09:00 – 10:00
+</option>
+
+
+<option value="10:00">
+10:00 – 11:00
+</option>
+
+
+<option value="11:00">
+11:00 – 12:00
+</option>
+
+
+<option value="13:00">
+01:00 – 02:00
+</option>
+
+
+<option value="14:00">
+02:00 – 03:00
+</option>
+
+
+<option value="15:00">
+03:00 – 04:00
+</option>
+
+
+<option value="16:00">
+04:00 – 05:00
+</option>
+
+
+</select>
+
+
+
+
+<button type="submit" class="service-button">
+
+Check Availability
+
+</button>
+
+
+</form>
+
+
+
+
+<p id="appointmentMessage"
+style="display:none; margin-top:15px; font-weight:bold; color:green;">
+
+Booking confirmed (pending verification).
+
+</p>
+
+
+</div>
+
+
+
+</section>
+
+
+</main>
+
+
+
+
+
+<!-- FOOTER -->
+
+<footer>
+
+<p>
+&copy; 2026 Aerial World Services Ltd. All Rights Reserved.
+</p>
+
+</footer>
+
+
+
+
+
+<!-- SCRIPT -->
+
+<script>
+
+
+// ================= ENQUIRY =================
+
+document.getElementById("contactForm").addEventListener("submit", function(e){
+
+    e.preventDefault();
+
+    document.getElementById("successMessage").style.display = "block";
+
+    this.reset();
+
+});
+
+
+
+
+
+// ================= HOLIDAYS =================
+
+const holidays = [
+
+    "2026-01-01",
+    "2026-03-03",
+    "2026-03-04",
+    "2026-04-03",
+    "2026-04-06",
+    "2026-05-01",
+    "2026-05-30",
+    "2026-08-31",
+    "2026-09-24",
+    "2026-10-24",
+    "2026-12-25",
+    "2026-12-26"
+
+];
+
+
+
+
+
+// ================= BOOKED SLOTS =================
+
+const bookedSlots = {
+
+    "2026-01-10": ["08:00", "09:00"],
+
+    "2026-01-12": ["14:00"]
+
+};
+
+
+
+
+
+const dateInput = document.getElementById("appointmentDate");
+
+
+
+// Prevent past dates
+
+const today = new Date().toISOString().split("T")[0];
+
+dateInput.setAttribute("min", today);
+
+
+
+
+
+
+// ================= DATE VALIDATION =================
+
+dateInput.addEventListener("change", function(){
+
+
+    const selected = new Date(this.value + "T00:00:00");
+
+    const day = selected.getDay();
+
+
+
+    if (holidays.includes(this.value)) {
+
+        alert("Public Holidays are not available for appointments.");
+
+        this.value = "";
+
+        return;
+
+    }
+
+
+
+    if (day === 0 || day === 6) {
+
+        alert("Weekends are not available for appointments.");
+
+        this.value = "";
+
+        return;
+
+    }
+
+
+});
+
+
+
+
+
+
+// ================= SLOT CHECK =================
+
+document.getElementById("appointmentForm").addEventListener("submit", function(e){
+
+
+    e.preventDefault();
+
+
+    const date = document.getElementById("appointmentDate").value;
+
+    const time = document.getElementById("appointmentTime").value;
+
+
+
+    if (bookedSlots[date] && bookedSlots[date].includes(time)) {
+
+
+        alert("This time slot is already booked. Please choose another.");
+
+
+        return;
+
+    }
+
+
+
+    document.getElementById("appointmentMessage").style.display = "block";
+
+
+    this.reset();
+
+
+});
+
+
+</script>
+
+
+</body>
+
+</html>
